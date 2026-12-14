@@ -1,0 +1,11 @@
+{
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "on",
+    "strings": "off"
+  },
+  // "editor.suggestOnTriggerCharacters": false, // Stops method suggetsions
+  // "editor.snippetSuggestions": "none", // Stops method suggetsions
+  "editor.inlineSuggest.enabled": false, // Stops inline AI suggestions
+  "editor.wordBasedSuggestions": "off"
+}
