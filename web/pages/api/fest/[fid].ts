@@ -1,10 +1,8 @@
 // Temp fetch schedule data
 import type { NextApiRequest, NextApiResponse } from "next";
 
-import type { TempSlotStruct } from "../../../entities/SlotType";
-import { Ciff_Schedule, Screen_List } from "../../../data";
-
-const { MOVIE_API_KEY } = process.env;
+import type { TempSlotStruct } from "@/entities/SlotType";
+import { Ciff_Schedule, Screen_List } from "@/data";
 
 async function fetchMovieData(slot: TempSlotStruct) {
   if (

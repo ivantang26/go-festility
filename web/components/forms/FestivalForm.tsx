@@ -1,7 +1,7 @@
 import React, { Fragment, ReactNode, useActionState } from "react";
 
-import styles from "../../styles/form";
-import { generateUniqueFestId } from "../../util/fest";
+import styles from "@/styles/form";
+import { generateUniqueFestId } from "@/util/fest";
 
 type FestivalFormProps = {
   children: ReactNode;

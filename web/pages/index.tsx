@@ -1,6 +1,6 @@
+import { GetServerSideProps } from "next";
 import Head from "next/head";
 import { Fragment } from "react";
-import { GetServerSideProps } from "next";
 
 import SlotCard from "../components/SlotCard";
 import { SlotStruct } from "../entities/SlotType";

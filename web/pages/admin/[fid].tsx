@@ -1,10 +1,9 @@
-import { GetServerSideProps } from "next";
-import { useRouter } from "next/router";
-
-import { FestivalStruct } from "../../entities/FestType";
-import { Fragment } from "react";
-import Head from "next/head";
 import dayjs from "dayjs";
+import Head from "next/head";
+import { GetServerSideProps } from "next";
+import { Fragment } from "react";
+
+import { FestivalStruct } from "@/entities/FestType";
 
 type ServerSideProps = {
   data?: FestivalStruct;
@@ -60,7 +59,7 @@ export const getServerSideProps: GetServerSideProps<ServerSideProps, PathProp> =
 
     const res = await fetch(url);
 
-    console.log(res.status)
+    console.log(res.status);
 
     if (res.status != 200) {
       return {

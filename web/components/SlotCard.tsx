@@ -3,9 +3,9 @@ import dayjs, { Dayjs } from "dayjs";
 import utc from "dayjs/plugin/utc";
 import timezone from "dayjs/plugin/timezone";
 
-import { DEF_TIMEZONE, SLOT_TIME_FORMAT } from "../constants";
-import styles from "../styles/Home.module.css";
-import { SlotStruct } from "../entities/SlotType";
+import { DEF_TIMEZONE, SLOT_TIME_FORMAT } from "@/constants";
+import styles from "@/styles/Home.module.css";
+import { SlotStruct } from "@/entities/SlotType";
 
 dayjs.extend(utc);
 dayjs.extend(timezone);
